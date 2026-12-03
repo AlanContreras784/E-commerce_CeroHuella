@@ -245,3 +245,16 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
+
+/* ---------- Botón "Agregar al carrito": verde oscuro, y al pasar el mouse queda en outline ---------- */
+.btn-carrito {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #283618;
+  --bs-btn-border-color: #283618;
+  --bs-btn-hover-color: #283618;
+  --bs-btn-hover-bg: transparent;
+  --bs-btn-hover-border-color: #283618;
+  --bs-btn-active-color: #283618;
+  --bs-btn-active-bg: transparent;
+  --bs-btn-active-border-color: #283618;
+}
