@@ -30,6 +30,7 @@ function Footer() {
                             <Nav.Link as={Link} to={'/productos#productos'} className="py-0 text-white">Productos</Nav.Link>
                             <Nav.Link as={Link} to={'/about'} className="py-0 text-white">Nosotros</Nav.Link>
                             <Nav.Link as={Link} to={'/contacto'} className="py-0 text-white">Contáctanos</Nav.Link>
+                            <Nav.Link as={Link} to={'/privacidad'} className="py-0 text-white">Privacidad</Nav.Link>
                         </Nav>
                     </Col>
 

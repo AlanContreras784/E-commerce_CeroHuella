@@ -1,0 +1,39 @@
+.privacidad-pagina {
+    background-color: #d3d1d1;
+    padding: 1.5rem 1rem 3rem;
+}
+
+.privacidad-contenido {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    background: #fff;
+    border: 1px solid #7cb744fa;
+    border-radius: 1rem;
+    box-shadow: 0 0.75rem 1.5rem rgba(54, 41, 41, 0.3);
+    color: #283618;
+    text-align: left;
+}
+
+.privacidad-contenido h1 {
+    font-style: italic;
+}
+
+.privacidad-contenido h2 {
+    margin-top: 1.75rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.privacidad-actualizacion {
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+.privacidad-legal {
+    margin-top: 1.75rem;
+    padding: 1rem;
+    border-left: 4px solid #7cb744;
+    background: #f4f7ef;
+    font-size: 0.95rem;
+}

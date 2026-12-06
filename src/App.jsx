@@ -27,6 +27,7 @@ import Biodegradables from "./components/Biodegradables";
 import BolsasYLamparas from "./components/BolsasYLamparas";
 import BotonWhatsApp from "./components/BotonWhatsApp";
 import Talleres from "./components/Talleres";
+import Privacidad from "./components/Privacidad";
 
 function App() {
   const { verificacionLog } = useAuthContext();
@@ -43,6 +44,7 @@ function App() {
         <Route path="/" element={<Home/>}/>
         <Route path="/talleres" element={<Talleres/>} />
         <Route path="/about" element={<About/>} />
+        <Route path="/privacidad" element={<Privacidad/>} />
         <Route path="/contacto" element={<FormularioConSweetAlert/>} />
         <Route path="/carrito" element={<Carrito/>} />
         <Route path="/productos" element={<ProductosContainer/>} />

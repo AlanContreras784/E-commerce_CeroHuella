@@ -205,7 +205,7 @@ export default function Carrito() {
 
                     <Form noValidate onSubmit={(e) => e.preventDefault()}>
                         <Form.Group className="mb-3" controlId="pedido-nombre">
-                            <Form.Label>Tu nombre</Form.Label>
+                            <Form.Label>Tu nombre (obligatorio)</Form.Label>
                             <Form.Control
                                 type="text"
                                 autoComplete="name"
@@ -232,6 +232,11 @@ export default function Carrito() {
                             />
                         </Form.Group>
                     </Form>
+
+                    <p className="carrito-privacidad">
+                        Guardamos tu nombre y tus observaciones solo para gestionar tu pedido.{" "}
+                        <Link to="/privacidad">Política de privacidad</Link>
+                    </p>
 
                     <Button
                         type="button"
