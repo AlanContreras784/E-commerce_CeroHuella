@@ -6,4 +6,4 @@ export const RESPONSABLE = {
   email: "cerohuella@gmail.com",                               // donde pueden pedir acceso, corrección o borrado de sus datos
 };
 
-export const FECHA_ACTUALIZACION = "5 de diciembre de 2026";
+export const FECHA_ACTUALIZACION = "7 de diciembre de 2026";

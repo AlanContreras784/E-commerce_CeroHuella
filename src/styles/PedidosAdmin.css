@@ -1,0 +1,128 @@
+.pedidos-pagina {
+    background-color: #d3d1d1;
+    padding: 1.5rem 1rem 3rem;
+    color: #283618;
+}
+
+.pedidos-contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.pedidos-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.pedidos-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.pedidos-buscador {
+    max-width: 380px;
+    margin-bottom: 1rem;
+}
+
+.pedidos-vacio,
+.pedidos-nota {
+    margin-top: 1.5rem;
+    text-align: center;
+    opacity: 0.8;
+}
+
+/* ---------- Cada pedido ---------- */
+.pedido-card {
+    margin-bottom: 0.75rem;
+    padding: 0.85rem 1rem;
+    background: #fff;
+    border: 1px solid #7cb744fa;
+    border-left-width: 6px;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.35rem 0.9rem rgba(54, 41, 41, 0.25);
+    text-align: left;
+}
+
+/* El borde izquierdo cambia de color según el estado */
+.pedido-card--pendiente { border-left-color: #ffc107; }
+.pedido-card--confirmado { border-left-color: #0d6efd; }
+.pedido-card--entregado { border-left-color: #198754; }
+.pedido-card--cancelado { border-left-color: #6c757d; }
+
+.pedido-resumen {
+    display: grid;
+    grid-template-columns: 9rem 1fr auto 9.5rem auto;
+    align-items: center;
+    gap: 0.5rem 1rem;
+}
+
+.pedido-principal,
+.pedido-cliente {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.pedido-codigo {
+    font-family: monospace;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.pedido-fecha,
+.pedido-cliente span {
+    font-size: 0.85rem;
+    opacity: 0.75;
+    overflow-wrap: anywhere;
+}
+
+.pedido-total {
+    font-size: 1.1rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.pedido-alerta {
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.pedido-detalle {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px dashed #b7c4a6;
+}
+
+@media (max-width: 767px) {
+    .pedido-resumen {
+        grid-template-columns: 1fr auto;
+    }
+
+    .pedido-estado,
+    .pedido-resumen > button {
+        grid-column: span 1;
+    }
+}
+
+/* ---------- Teléfono del cliente ---------- */
+.pedido-telefono {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px dashed #b7c4a6;
+}
+
+.pedido-telefono__fila {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pedido-telefono__fila input {
+    max-width: 260px;
+}

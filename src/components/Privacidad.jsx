@@ -24,6 +24,11 @@ export default function Privacidad() {
                         Si iniciaste sesión, también tu email.
                     </li>
                     <li>
+                        <strong>Tu número de teléfono:</strong> no lo pedimos en el sitio. Lo recibimos cuando nos
+                        escribís por WhatsApp para enviar tu pedido, y la persona administradora puede anotarlo
+                        junto al pedido, solo para responderte y coordinar el pago y la entrega.
+                    </li>
+                    <li>
                         <strong>Si te registrás:</strong> los datos que completes en el formulario de registro.
                     </li>
                 </ul>
@@ -31,7 +36,8 @@ export default function Privacidad() {
                 <h2>3. Para qué los usamos</h2>
                 <p>
                     Para gestionar tu pedido: identificarlo, confirmar disponibilidad y coordinar el pago y la
-                    entrega con vos por WhatsApp. No usamos estos datos para otra finalidad, ni los vendemos o
+                    entrega con vos por WhatsApp. Tu número de teléfono se usa solo para eso: no te enviamos
+                    publicidad ni promociones sin tu permiso. No usamos estos datos para otra finalidad, ni los vendemos o
                     cedemos a terceros.
                 </p>
 

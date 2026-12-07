@@ -234,7 +234,8 @@ export default function Carrito() {
                     </Form>
 
                     <p className="carrito-privacidad">
-                        Guardamos tu nombre y tus observaciones solo para gestionar tu pedido.{" "}
+                        Guardamos tu nombre y tus observaciones para gestionar tu pedido. Cuando nos escribís por
+                        WhatsApp recibimos tu número, y puede quedar anotado junto a tu pedido solo para responderte.{" "}
                         <Link to="/privacidad">Política de privacidad</Link>
                     </p>
 

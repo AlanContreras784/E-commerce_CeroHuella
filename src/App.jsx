@@ -28,6 +28,7 @@ import BolsasYLamparas from "./components/BolsasYLamparas";
 import BotonWhatsApp from "./components/BotonWhatsApp";
 import Talleres from "./components/Talleres";
 import Privacidad from "./components/Privacidad";
+import PedidosAdmin from "./components/PedidosAdmin";
 
 function App() {
   const { verificacionLog } = useAuthContext();
@@ -63,6 +64,7 @@ function App() {
         <Route path="/login" element={<Login/>} />
         <Route path="/registrarse" element={<Registrarse/>} />
         <Route path="/admin/usuarios" element={<UsuariosContainerFirebase/>} />
+        <Route path="/admin/pedidos" element={<PedidosAdmin/>} />
         <Route path="/admin/usuarios/:id" element={<UsuarioDetalleFirebase/>} />
         <Route path="/admin/editarUsuario/:id" element={<FormularioEdicionUsuario/>} />
       </Routes>
