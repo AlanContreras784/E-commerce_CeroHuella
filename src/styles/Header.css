@@ -48,15 +48,16 @@
     --bs-nav-link-padding-y: 0.5rem;
 } 
 
-@media (min-width: 992px) {
-    .navbar-expand-lg .navbar-nav .nav-link {
+/* El menú se muestra completo desde 1200px de ancho; por debajo (tablets y celulares) pasa al botón de las 3 rayitas */
+@media (min-width: 1200px) {
+    .navbar-expand-xl .navbar-nav .nav-link {
         padding-right: var(--bs-navbar-nav-link-padding-x); 
         padding-left: 0.5rem; 
         justify-content: end;
         align-items: end;
         background-color:none;
     }
-    .navbar-expand-lg .offcanvas .offcanvas-body .navbar-nav{
+    .navbar-expand-xl .offcanvas .offcanvas-body .navbar-nav{
         align-items: center;
     }
     .offcanvas-body,
@@ -90,3 +91,31 @@
     color: #ffffff;
     font-weight: 600;
 }
+
+
+/* ---------- Que nada se corte ni se apriete ---------- */
+
+/* Los textos del menú no se parten en dos renglones */
+.navbar-nav .nav-link,
+.navbar-nav .dropdown-toggle {
+    white-space: nowrap;
+}
+
+/* El nombre de usuario se acorta con "..." si es muy largo, en vez de salirse de la pantalla */
+.usuario-nombre {
+    display: inline-block;
+    max-width: 8rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: bottom;
+}
+
+/* El buscador no se achica hasta quedar como un cuadradito */
+@media (min-width: 1200px) {
+    .navbar-expand-xl .border-boton {
+        flex: 0 1 15rem;
+        min-width: 12rem;
+    }
+}
+
